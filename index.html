@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Date App</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-r from-indigo-500 to-purple-600 min-h-screen flex items-center justify-center p-6">
+
+  <div class="bg-white w-full max-w-6xl rounded-2xl shadow-2xl p-8">
+
+    <div class="grid md:grid-cols-2 gap-6">
+
+      <div class="bg-gray-100 p-6 rounded-xl shadow">
+        <h2 class="text-xl font-bold mb-4 text-gray-700">Select Your Birth Date</h2>
+
+        <input 
+          type="datetime-local" 
+          id="birthDate"
+          class="w-full border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500"
+        >
+      </div>
+
+      <div class="bg-indigo-700 text-white p-6 rounded-xl shadow">
+        <h2 class="text-xl font-bold mb-4">Current Date & Time</h2>
+        <p id="currentDate" class="text-lg"></p>
+      </div>
+
+    </div>
+
+    <div class="mt-8 bg-gray-100 p-6 rounded-xl shadow">
+      <h2 class="text-xl font-bold mb-6 text-center text-gray-700">Actions</h2>
+
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
+
+        <button onclick="getToday()" class="btn">Get Name of Today</button>
+        <button onclick="calculateDays()" class="btn">Calculate Days Passed</button>
+        <button onclick="nextBirthday()" class="btn">When is Your Next Birthday?</button>
+        <button onclick="greetUser()" class="btn">Greet User</button>
+        <button onclick="tellTime()" class="btn">Tell Current Time</button>
+        <button onclick="calculateAgeFull()" class="btn bg-green-600 hover:bg-green-700">
+          Full Age Calculator
+        </button>
+
+      </div>
+    </div>
+
+    <div class="mt-8 bg-white border-2 border-indigo-200 p-6 rounded-xl shadow text-center">
+      <h2 class="text-xl font-bold mb-4 text-gray-700">Output / Result</h2>
+      <div id="output" class="text-lg text-indigo-700 font-semibold"></div>
+    </div>
+
+  </div>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+  <script src="script.js"></script>
+
+  <style>
+    .btn {
+      @apply bg-purple-600 text-white p-3 rounded-lg shadow hover:bg-purple-700 transition duration-300;
+    }
+  </style>
+
+</body>
+</html>
